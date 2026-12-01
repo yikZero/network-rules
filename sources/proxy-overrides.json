@@ -4,7 +4,10 @@
     {
       "domain": [
         "forum.cursor.com",
-        "gsa.apple.com"
+        "gsa.apple.com",
+        "studio.tripo3d.com",
+        "tripo-webapp-assets.tripo3d.com",
+        "www.tripo3d.com"
       ]
     },
     {
@@ -16,6 +19,11 @@
       "domain_suffix": [
         "cindy.app",
         "cindy.cn"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "tripo3d.ai"
       ]
     }
   ]

@@ -1,6 +1,10 @@
 # Generated matching data; contains no policy or device configuration.
 DOMAIN,forum.cursor.com
 DOMAIN,gsa.apple.com
+DOMAIN,studio.tripo3d.com
+DOMAIN,tripo-webapp-assets.tripo3d.com
+DOMAIN,www.tripo3d.com
 DOMAIN-SUFFIX,deepseek.com
 DOMAIN-SUFFIX,cindy.app
 DOMAIN-SUFFIX,cindy.cn
+DOMAIN-SUFFIX,tripo3d.ai

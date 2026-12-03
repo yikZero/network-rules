@@ -1,0 +1,35 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "mypikpak.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "mypikpak.net"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "pikpak.me"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "pikpakdrive.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "pikpak.io"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "pickpackapp.com"
+      ]
+    }
+  ],
+  "version": 3
+}

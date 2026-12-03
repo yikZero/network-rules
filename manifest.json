@@ -57,6 +57,14 @@
       "bytes": 266,
       "sha256": "7fdb0c248deb47ef938f52a7220db2b6ac1310742f5a3634f505070677e83894"
     },
+    "sing-box/pikpak.json": {
+      "bytes": 450,
+      "sha256": "27ab4d8807db8935f0e26555455906b368b0ec0ec18dcf207e4178916c7b172b"
+    },
+    "sing-box/pikpak.srs": {
+      "bytes": 104,
+      "sha256": "feb2dbd6dea941a16756aec9eb7867b7866171aff88bc5ace5f85642f00d1052"
+    },
     "sing-box/prime-video.json": {
       "bytes": 1131,
       "sha256": "98d658656f255ac485db4245f926c4dfdd5e3964a6cb02384c7e7616a36907fd"
@@ -113,6 +121,10 @@
       "bytes": 671,
       "sha256": "263211fe8ceac72468ddd9c6e18a430e39cd48a31fac54eb0caeb1f864e227d4"
     },
+    "surge/pikpak.list": {
+      "bytes": 233,
+      "sha256": "9fd82438c6d77906b9a95857141cd93693e84668cdb3bdaa3f08e8ff1d8e7206"
+    },
     "surge/prime-video.list": {
       "bytes": 536,
       "sha256": "cc191964c63d94e84956b62fc0169b34ff66aced85260be9d10e0e0fca491e53"
@@ -130,7 +142,7 @@
       "sha256": "cb9244b09a96c7356f29a9443e9c19f67d6db1afa7c78284d4dfce29559eb9fb"
     }
   },
-  "revision": "rules-495edc9ea43c4e922b6fa477",
+  "revision": "rules-aa446dd83719ab759a927071",
   "schema": 1,
   "sets": {
     "ai": {
@@ -205,6 +217,18 @@
       },
       "surge": "surge/google-meet.list"
     },
+    "pikpak": {
+      "dns": {
+        "binary": "sing-box/pikpak.srs",
+        "source": "sing-box/pikpak.json"
+      },
+      "entries": 6,
+      "route": {
+        "binary": "sing-box/pikpak.srs",
+        "source": "sing-box/pikpak.json"
+      },
+      "surge": "surge/pikpak.list"
+    },
     "prime-video": {
       "dns": {
         "binary": "sing-box/prime-video.srs",
@@ -262,5 +286,5 @@
       "sha256": "5e66a0c3798c02e8fdbdfd366c178b3273f03746e677193c35b5e4a411b6cbde"
     }
   },
-  "version": "495edc9ea43c4e922b6fa477"
+  "version": "aa446dd83719ab759a927071"
 }

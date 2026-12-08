@@ -57,6 +57,22 @@
       "bytes": 266,
       "sha256": "7fdb0c248deb47ef938f52a7220db2b6ac1310742f5a3634f505070677e83894"
     },
+    "sing-box/httpdns-block-dns.json": {
+      "bytes": 2492,
+      "sha256": "a5687da6d1b73fa4ee25deb8ff3e2776b3fa2268a4ce5973731c8b7ae33fcaec"
+    },
+    "sing-box/httpdns-block-dns.srs": {
+      "bytes": 475,
+      "sha256": "de1065c3a9f56d76820b713a6c137104b0aa57a806540dc40ded46d1babc8dd5"
+    },
+    "sing-box/httpdns-block.json": {
+      "bytes": 2890,
+      "sha256": "1e6450ce7d4e2590990060ff1929757138e1c21f663375caee35b72895dba324"
+    },
+    "sing-box/httpdns-block.srs": {
+      "bytes": 524,
+      "sha256": "89794dfca50e583b4fea093a9b22e7f72a0e75df6e5c73b28ce36d8ff0fe9454"
+    },
     "sing-box/pikpak.json": {
       "bytes": 450,
       "sha256": "27ab4d8807db8935f0e26555455906b368b0ec0ec18dcf207e4178916c7b172b"
@@ -121,6 +137,10 @@
       "bytes": 671,
       "sha256": "263211fe8ceac72468ddd9c6e18a430e39cd48a31fac54eb0caeb1f864e227d4"
     },
+    "surge/httpdns-block.list": {
+      "bytes": 1311,
+      "sha256": "c42d7825533bdad83e33a4b08e87ecbbe6964a4cebdba22be8a3c6c4d317c682"
+    },
     "surge/pikpak.list": {
       "bytes": 233,
       "sha256": "9fd82438c6d77906b9a95857141cd93693e84668cdb3bdaa3f08e8ff1d8e7206"
@@ -142,7 +162,7 @@
       "sha256": "cb9244b09a96c7356f29a9443e9c19f67d6db1afa7c78284d4dfce29559eb9fb"
     }
   },
-  "revision": "rules-aa446dd83719ab759a927071",
+  "revision": "rules-941a94120e0fc61ca09ba25d",
   "schema": 1,
   "sets": {
     "ai": {
@@ -217,6 +237,18 @@
       },
       "surge": "surge/google-meet.list"
     },
+    "httpdns-block": {
+      "dns": {
+        "binary": "sing-box/httpdns-block-dns.srs",
+        "source": "sing-box/httpdns-block-dns.json"
+      },
+      "entries": 40,
+      "route": {
+        "binary": "sing-box/httpdns-block.srs",
+        "source": "sing-box/httpdns-block.json"
+      },
+      "surge": "surge/httpdns-block.list"
+    },
     "pikpak": {
       "dns": {
         "binary": "sing-box/pikpak.srs",
@@ -286,5 +318,5 @@
       "sha256": "5e66a0c3798c02e8fdbdfd366c178b3273f03746e677193c35b5e4a411b6cbde"
     }
   },
-  "version": "aa446dd83719ab759a927071"
+  "version": "941a94120e0fc61ca09ba25d"
 }

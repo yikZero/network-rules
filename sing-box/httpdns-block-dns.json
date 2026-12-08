@@ -1,0 +1,175 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "httpdns.bilivideo.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.alicdn.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns-api.aliyuncs.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns-sc.aliyuncs.com"
+      ]
+    },
+    {
+      "domain": [
+        "resolvers-cn.httpdns.aliyuncs.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "httpdns.pro"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.kg.qq.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.baidu.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpsdns.baidu.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.baidubce.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.bcelive.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.volcengineapi.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.n.netease.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns-sdk.n.netease.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.music.163.com"
+      ]
+    },
+    {
+      "domain": [
+        "music.httpdns.c.163.com"
+      ]
+    },
+    {
+      "domain": [
+        "lofter.httpdns.c.163.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.yunxinfw.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.yunxindns.com"
+      ]
+    },
+    {
+      "domain": [
+        "dns.jd.com"
+      ]
+    },
+    {
+      "domain": [
+        "doh.iqiyi.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.meituan.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdnsvip.meituan.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdnsmultiapi.meituan.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdnsmultiapivip.meituan.com"
+      ]
+    },
+    {
+      "domain": [
+        "dnspod.meituan.httpdns.qcloud.com"
+      ]
+    },
+    {
+      "domain": [
+        "dnspod.meituan.httpdns.start.qcloud.com"
+      ]
+    },
+    {
+      "domain": [
+        "dns.weibo.cn"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.calorietech.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.immomo.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.c.cdnhwc2.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.ocloud.oppomobile.com"
+      ]
+    },
+    {
+      "domain": [
+        "httpdns.push.oppomobile.com"
+      ]
+    },
+    {
+      "domain": [
+        "yuyin-httpdns.gslb.yy.com"
+      ]
+    }
+  ],
+  "version": 3
+}

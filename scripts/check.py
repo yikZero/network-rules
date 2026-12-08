@@ -25,7 +25,7 @@ class PublicationTests(unittest.TestCase):
     def test_owned_sources_are_publishable(self):
         docs, _ = rules.documents()
         self.assertEqual(set(docs), {'ai', 'proxy-overrides', 'direct', 'proxy', 'bulk',
-                                    'google-meet', 'work', 'design', 'dropbox', 'prime-video', 'pikpak'})
+                                    'google-meet', 'work', 'design', 'dropbox', 'prime-video', 'pikpak', 'httpdns-block'})
         for name, doc in docs.items():
             exported = rules.parse_surging(rules.surge(doc))
             flatten = lambda d: {(k, v) for row in d['rules'] for k, values in row.items() for v in values}
@@ -76,6 +76,18 @@ class PublicationTests(unittest.TestCase):
         self.assertTrue(any('cindy.cn' in row.get('domain_suffix', []) for row in overrides['rules']))
         self.assertFalse(any('cindy.cn' in row.get('domain_suffix', []) for row in ai['rules']))
         self.assertFalse(any('openai' in row.get('domain_keyword', []) for row in ai['rules']))
+
+    def test_httpdns_block_excludes_wechat_and_public_doh_resolvers(self):
+        docs, _ = rules.documents()
+        doc = docs['httpdns-block']
+        values = {v for row in doc['rules'] for vals in row.values() for v in vals}
+        self.assertIn('httpdns.bilivideo.com', values)
+        self.assertIn('203.107.1.0/24', values)
+        for forbidden in ('dns.weixin.qq.com', 'aedns.weixin.qq.com', 'doh.pub', 'dns.alidns.com',
+                          '119.29.29.29/32', '1.12.12.12/32', '223.5.5.5/32', '223.6.6.6/32'):
+            self.assertNotIn(forbidden, values)
+        dns_variant = rules.native(doc, dns=True)
+        self.assertTrue(all('ip_cidr' not in row for row in dns_variant['rules']))
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)
